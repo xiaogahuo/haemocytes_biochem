@@ -1,0 +1,23 @@
+function save_stability_xlsx(R, eid, group, outfile)
+% save_stability_xlsx 把一组稳定性结果写成 2-sheet 的 xlsx（Stability 汇总 + Individual_stability 明细）
+    n = length(eid);
+
+    S = cell(1, 12);
+    S(1,:) = {2, 2, group, 'multiview_NMF', R.n_bootstrap_valid, ...
+              R.mean_ARI, R.std_ARI, R.mean_Jacc, R.std_Jacc, ...
+              R.mean_ind, R.median_ind, R.min_ind};
+
+    I = [repmat({2},n,1), repmat({2},n,1), repmat({group},n,1), ...
+         repmat({'multiview_NMF'},n,1), num2cell(eid), ...
+         num2cell(R.label_ref - 1), num2cell(R.ind)];   % orig_label 转 0/1
+
+    S = cell2table(S, 'VariableNames', {'components','clust_num','group','method', ...
+        'n_bootstrap_valid','mean_ARI','std_ARI','mean_Jaccard','std_Jaccard', ...
+        'mean_individual_stability','median_individual_stability','min_individual_stability'});
+    I = cell2table(I, 'VariableNames', {'components','clust_num','group','method', ...
+        'ID','orig_label','individual_stability'});
+
+    writetable(S, outfile, 'Sheet', 'Stability');
+    writetable(I, outfile, 'Sheet', 'Individual_stability');
+    fprintf('已保存 %s\n', outfile);
+end

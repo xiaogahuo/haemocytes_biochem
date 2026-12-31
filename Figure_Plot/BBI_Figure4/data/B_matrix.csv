@@ -1,0 +1,337 @@
+﻿method,tissue,gene,ref_mark,Z,q,PP4,HEIDI_P,source_row,note,ref_ring,ref_white_center,source_file,full_source_row,reference_panel,gene_id,P
+TWAS,Cortex,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Cortex,PLEKHM1,color,4.738,0.0010815709090909,0.959,,S10!554,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!71639,GTExv8.EUR.Brain_Cortex,ENSG00000225190.10,2.16e-6
+TWAS,Cortex,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Cortex,SPPL2C,color,4.89539,0.000600372,0.630,,S10!515,TWAS tissue q · S10,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!71646,GTExv8.EUR.Brain_Cortex,ENSG00000185294.6,9.81e-7
+TWAS,Cortex,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Cortex,LRRC37A,gray,3.14991,0.33252,0.948,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!71652,GTExv8.EUR.Brain_Cortex,ENSG00000176681.14,0.00163
+TWAS,Cortex,LRRC37A2,color,4.30514,0.0065702571428571,0.966,,S10!629,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!71655,GTExv8.EUR.Brain_Cortex,ENSG00000238083.7,1.67e-5
+TWAS,Cortex,ARL17A,color,3.99105,0.02265165,0.966,,S10!713,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!71656,GTExv8.EUR.Brain_Cortex,ENSG00000185829.17,6.58e-5
+TWAS,"Frontal cortex, BA9",FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,"Frontal cortex, BA9",PLEKHM1,gray,3.4625,0.111932909090909,0.954,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!76263,GTExv8.EUR.Brain_Frontal_Cortex_BA9,ENSG00000225190.10,0.000535
+TWAS,"Frontal cortex, BA9",CRHR1,color,4.9053,0.000516532125,0.794,,S10!512,TWAS tissue q · S10,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!76268,GTExv8.EUR.Brain_Frontal_Cortex_BA9,ENSG00000120088.14,9.33e-7
+TWAS,"Frontal cortex, BA9",SPPL2C,color,4.738,0.001058531,0.613,,S10!555,TWAS tissue q · S10,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!76269,GTExv8.EUR.Brain_Frontal_Cortex_BA9,ENSG00000185294.6,2.16e-6
+TWAS,"Frontal cortex, BA9",MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,"Frontal cortex, BA9",LRRC37A,gray,3.4745,0.111932909090909,0.954,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!76274,GTExv8.EUR.Brain_Frontal_Cortex_BA9,ENSG00000176681.14,0.000512
+TWAS,"Frontal cortex, BA9",LRRC37A2,color,4.6748,0.0011837509090909,0.966,,S10!580,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!76277,GTExv8.EUR.Brain_Frontal_Cortex_BA9,ENSG00000238083.7,2.94e-6
+TWAS,"Frontal cortex, BA9",ARL17A,color,4.5064,0.0024322591666666,0.968,,S10!600,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!76278,GTExv8.EUR.Brain_Frontal_Cortex_BA9,ENSG00000185829.17,6.59e-6
+TWAS,"Anterior cingulate, BA24",FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,"Anterior cingulate, BA24",PLEKHM1,color,4.738,0.0007854,0.889,,S10!549,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!48393,GTExv8.EUR.Brain_Anterior_cingulate_cortex_BA24,ENSG00000225190.10,2.16e-6
+TWAS,"Anterior cingulate, BA24",CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,"Anterior cingulate, BA24",SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,"Anterior cingulate, BA24",MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,"Anterior cingulate, BA24",LRRC37A,gray,2.55294,0.629651186440678,0.895,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!48403,GTExv8.EUR.Brain_Anterior_cingulate_cortex_BA24,ENSG00000176681.14,0.0107
+TWAS,"Anterior cingulate, BA24",LRRC37A2,color,4.70398,0.0007854,0.966,,S10!574,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!48406,GTExv8.EUR.Brain_Anterior_cingulate_cortex_BA24,ENSG00000238083.7,2.55e-6
+TWAS,"Anterior cingulate, BA24",ARL17A,color,5.11007,0.000260029,0.968,,S10!96,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!48407,GTExv8.EUR.Brain_Anterior_cingulate_cortex_BA24,ENSG00000185829.17,3.22e-7
+TWAS,Caudate,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Caudate,PLEKHM1,color,4.738,0.00089064,0.958,,S10!550,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!53021,GTExv8.EUR.Brain_Caudate_basal_ganglia,ENSG00000225190.10,2.16e-6
+TWAS,Caudate,CRHR1,color,-4.101728,0.0144905714285714,0.842,,S10!670,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!53026,GTExv8.EUR.Brain_Caudate_basal_ganglia,ENSG00000120088.14,4.1e-5
+TWAS,Caudate,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Caudate,MAPT,color,4.058741,0.0162624266666667,0.899,,S10!684,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!53027,GTExv8.EUR.Brain_Caudate_basal_ganglia,ENSG00000186868.15,4.93e-5
+TWAS,Caudate,LRRC37A,gray,3.362771,0.159160666666667,0.958,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!53034,GTExv8.EUR.Brain_Caudate_basal_ganglia,ENSG00000176681.14,0.000772
+TWAS,Caudate,LRRC37A2,color,5.084085,0.0002982294545454,0.967,,S10!137,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!53037,GTExv8.EUR.Brain_Caudate_basal_ganglia,ENSG00000238083.7,3.69e-7
+TWAS,Caudate,ARL17A,color,5.104,0.0002982294545454,0.973,,S10!100,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!53038,GTExv8.EUR.Brain_Caudate_basal_ganglia,ENSG00000185829.17,3.33e-7
+TWAS,Putamen,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Putamen,PLEKHM1,color,4.74971,0.00071638,0.959,,S10!545,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!92405,GTExv8.EUR.Brain_Putamen_basal_ganglia,ENSG00000225190.10,2.04e-6
+TWAS,Putamen,CRHR1,color,-5.096,0.000278124,0.328,,S10!126,TWAS tissue q · S10,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!92410,GTExv8.EUR.Brain_Putamen_basal_ganglia,ENSG00000120088.14,3.47e-7
+TWAS,Putamen,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Putamen,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Putamen,LRRC37A,gray,2.65236,0.612179272727273,0.874,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!92417,GTExv8.EUR.Brain_Putamen_basal_ganglia,ENSG00000176681.14,0.00799
+TWAS,Putamen,LRRC37A2,color,4.69931,0.0008460415384615,0.968,,S10!575,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!92420,GTExv8.EUR.Brain_Putamen_basal_ganglia,ENSG00000238083.7,2.61e-6
+TWAS,Putamen,ARL17A,color,5.113,0.000278124,0.974,,S10!88,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!92421,GTExv8.EUR.Brain_Putamen_basal_ganglia,ENSG00000185829.17,3.17e-7
+TWAS,Nucleus accumbens,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Nucleus accumbens,PLEKHM1,color,4.90841,0.000376227,0.983,,S10!510,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!88048,GTExv8.EUR.Brain_Nucleus_accumbens_basal_ganglia,ENSG00000225190.10,9.18e-7
+TWAS,Nucleus accumbens,CRHR1,color,-4.40481,0.003258175,0.964,,S10!614,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!88053,GTExv8.EUR.Brain_Nucleus_accumbens_basal_ganglia,ENSG00000120088.14,1.06e-5
+TWAS,Nucleus accumbens,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Nucleus accumbens,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Nucleus accumbens,LRRC37A,gray,2.86961,0.42110375,0.052,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!88060,GTExv8.EUR.Brain_Nucleus_accumbens_basal_ganglia,ENSG00000176681.14,0.00411
+TWAS,Nucleus accumbens,LRRC37A2,color,4.9332,0.0003616965454545,0.966,,S10!498,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!88063,GTExv8.EUR.Brain_Nucleus_accumbens_basal_ganglia,ENSG00000238083.7,8.09e-7
+TWAS,Nucleus accumbens,ARL17A,color,4.78181,0.0006112371428571,0.967,,S10!536,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!88064,GTExv8.EUR.Brain_Nucleus_accumbens_basal_ganglia,ENSG00000185829.17,1.74e-6
+TWAS,Amygdala,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Amygdala,PLEKHM1,color,4.738,0.0005030836363636,0.852,,S10!548,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!45155,GTExv8.EUR.Brain_Amygdala,ENSG00000225190.10,2.16e-6
+TWAS,Amygdala,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Amygdala,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Amygdala,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Amygdala,LRRC37A,gray,3.06704,0.278326363636364,0.938,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!45165,GTExv8.EUR.Brain_Amygdala,ENSG00000176681.14,0.00216
+TWAS,Amygdala,LRRC37A2,color,5.09134,0.0001685226666666,0.965,,S10!132,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!45168,GTExv8.EUR.Brain_Amygdala,ENSG00000238083.7,3.56e-7
+TWAS,Amygdala,ARL17A,color,5.11663,0.0001685226666666,0.964,,S10!79,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!45169,GTExv8.EUR.Brain_Amygdala,ENSG00000185829.17,3.11e-7
+TWAS,Hippocampus,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Hippocampus,PLEKHM1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Hippocampus,CRHR1,color,-4.85013,0.0003909163636363,0.976,,S10!525,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!79905,GTExv8.EUR.Brain_Hippocampus,ENSG00000120088.14,1.23e-6
+TWAS,Hippocampus,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Hippocampus,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Hippocampus,LRRC37A,gray,3.29536,0.1718284,0.945,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!79911,GTExv8.EUR.Brain_Hippocampus,ENSG00000176681.14,0.000983
+TWAS,Hippocampus,LRRC37A2,color,4.93135,0.0003173591111111,0.969,,S10!499,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!79913,GTExv8.EUR.Brain_Hippocampus,ENSG00000238083.7,8.17e-7
+TWAS,Hippocampus,ARL17A,color,4.77637,0.0005185733333333,0.969,,S10!538,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!79914,GTExv8.EUR.Brain_Hippocampus,ENSG00000185829.17,1.78e-6
+TWAS,Hypothalamus,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Hypothalamus,PLEKHM1,gray,2.278,0.704575130434783,0.679,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!83401,GTExv8.EUR.Brain_Hypothalamus,ENSG00000225190.10,0.0227
+TWAS,Hypothalamus,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Hypothalamus,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Hypothalamus,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Hypothalamus,LRRC37A,gray,3.5808,0.074645375,0.957,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!83413,GTExv8.EUR.Brain_Hypothalamus,ENSG00000176681.14,0.000343
+TWAS,Hypothalamus,LRRC37A2,color,4.7927,0.000478775,0.972,,S10!530,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!83416,GTExv8.EUR.Brain_Hypothalamus,ENSG00000238083.7,1.65e-6
+TWAS,Hypothalamus,ARL17A,color,5.0037,0.0002029056363636,0.971,,S10!317,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!83417,GTExv8.EUR.Brain_Hypothalamus,ENSG00000185829.17,5.62e-7
+TWAS,Substantia nigra,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Substantia nigra,PLEKHM1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Substantia nigra,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Substantia nigra,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Substantia nigra,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Substantia nigra,LRRC37A,gray,3.5313,0.0709850769230769,0.903,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!98070,GTExv8.EUR.Brain_Substantia_nigra,ENSG00000176681.14,0.000414
+TWAS,Substantia nigra,LRRC37A2,color,5.104,0.0001368606,0.973,,S10!102,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!98073,GTExv8.EUR.Brain_Substantia_nigra,ENSG00000238083.7,3.33e-7
+TWAS,Substantia nigra,ARL17A,color,5.054,0.0001368606,0.282,,S10!160,TWAS tissue q · S10,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!98074,GTExv8.EUR.Brain_Substantia_nigra,ENSG00000185829.17,4.33e-7
+TWAS,Cerebellum,FMNL1,color,-4.738,0.0009094870588235,0.999,,S10!552,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!65747,GTExv8.EUR.Brain_Cerebellum,ENSG00000184922.13,2.16e-6
+TWAS,Cerebellum,PLEKHM1,color,-5.2032,0.0003287567142857,0.987,,S10!30,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!65751,GTExv8.EUR.Brain_Cerebellum,ENSG00000225190.10,1.96e-7
+TWAS,Cerebellum,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Cerebellum,SPPL2C,color,4.985,0.0003287567142857,0.987,,S10!407,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!65758,GTExv8.EUR.Brain_Cerebellum,ENSG00000185294.6,6.2e-7
+TWAS,Cerebellum,MAPT,color,-4.94798,0.0003579,0.918,,S10!489,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!65759,GTExv8.EUR.Brain_Cerebellum,ENSG00000186868.15,7.5e-7
+TWAS,Cerebellum,LRRC37A,gray,3.67561,0.06785784,0.957,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!65767,GTExv8.EUR.Brain_Cerebellum,ENSG00000176681.14,0.000237
+TWAS,Cerebellum,LRRC37A2,color,4.78735,0.00075606375,0.966,,S10!532,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!65770,GTExv8.EUR.Brain_Cerebellum,ENSG00000238083.7,1.69e-6
+TWAS,Cerebellum,ARL17A,color,4.51873,0.0023433031578947,0.967,,S10!596,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!65772,GTExv8.EUR.Brain_Cerebellum,ENSG00000185829.17,6.22e-6
+TWAS,Cerebellar hemisphere,FMNL1,color,-4.738,0.0006829010526315,0.999,,S10!551,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!58822,GTExv8.EUR.Brain_Cerebellar_Hemisphere,ENSG00000184922.13,2.16e-6
+TWAS,Cerebellar hemisphere,PLEKHM1,color,-5.21759,0.000294805076923,0.988,,S10!22,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!58826,GTExv8.EUR.Brain_Cerebellar_Hemisphere,ENSG00000225190.10,1.81e-7
+TWAS,Cerebellar hemisphere,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Cerebellar hemisphere,SPPL2C,color,5.00695,0.000294805076923,0.987,,S10!213,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!58833,GTExv8.EUR.Brain_Cerebellar_Hemisphere,ENSG00000185294.6,5.53e-7
+TWAS,Cerebellar hemisphere,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Cerebellar hemisphere,LRRC37A,color,4.51187,0.0019312505,0.952,,S10!598,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!58841,GTExv8.EUR.Brain_Cerebellar_Hemisphere,ENSG00000176681.14,6.43e-6
+TWAS,Cerebellar hemisphere,LRRC37A2,color,4.91776,0.0003504083333333,0.967,,S10!507,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!58844,GTExv8.EUR.Brain_Cerebellar_Hemisphere,ENSG00000238083.7,8.75e-7
+TWAS,Cerebellar hemisphere,ARL17A,color,4.78553,0.000570665,0.966,,S10!533,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!58846,GTExv8.EUR.Brain_Cerebellar_Hemisphere,ENSG00000185829.17,1.71e-6
+TWAS,Cervical spinal cord,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Cervical spinal cord,PLEKHM1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Cervical spinal cord,CRHR1,color,-4.908665,0.0002810605,0.636,,S10!509,TWAS tissue q · S10,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!95686,GTExv8.EUR.Brain_Spinal_cord_cervical_c-1,ENSG00000120088.14,9.17e-7
+TWAS,Cervical spinal cord,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Cervical spinal cord,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Cervical spinal cord,LRRC37A,gray,3.327546,0.127854285714286,0.945,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!95693,GTExv8.EUR.Brain_Spinal_cord_cervical_c-1,ENSG00000176681.14,0.000876
+TWAS,Cervical spinal cord,LRRC37A2,color,4.758433,0.0004980625,0.969,,S10!542,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!95696,GTExv8.EUR.Brain_Spinal_cord_cervical_c-1,ENSG00000238083.7,1.95e-6
+TWAS,Cervical spinal cord,ARL17A,gray,1.463987,0.889029239766082,,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!95697,GTExv8.EUR.Brain_Spinal_cord_cervical_c-1,ENSG00000185829.17,0.143
+TWAS,Whole blood,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Whole blood,PLEKHM1,color,-4.43843,0.0078771666666666,0.979,,S10!608,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!288766,GTExv8.EUR.Whole_Blood,ENSG00000225190.10,9.06e-6
+TWAS,Whole blood,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Whole blood,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Whole blood,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,TWAS_FDR_results.xlsx,,,,
+TWAS,Whole blood,LRRC37A,gray,3.13472,0.384542857142857,0.950,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!288778,GTExv8.EUR.Whole_Blood,ENSG00000176681.14,0.00172
+TWAS,Whole blood,LRRC37A2,color,4.0978,0.0296638636363636,0.967,,S10!672,TWAS tissue q · S10,1,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!288781,GTExv8.EUR.Whole_Blood,ENSG00000238083.7,4.17e-5
+TWAS,Whole blood,ARL17A,gray,0.22712,0.985041677958446,,,,组织内 q ≥ 0.05，灰点不加外圈。,0,0,TWAS_FDR_results.xlsx,0_VS_1_TWAS!288782,GTExv8.EUR.Whole_Blood,ENSG00000185829.17,0.82
+eQTL-SMR,Cortex,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cortex,PLEKHM1,color,,0.045181676775,,0.5838799,S12!58,SMR panel q · S12,0,1,SMR_all.csv.gz,13820,eQTL_GTEx_Brain_Cortex_v10,ENSG00000225190,5.339046e-05
+eQTL-SMR,Cortex,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cortex,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cortex,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cortex,LRRC37A,color,,0.0027143214875,,,S12!12,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9974,eQTL_GTEx_Brain_Cortex_v10,ENSG00000176681,1.510095e-06
+eQTL-SMR,Cortex,LRRC37A2,color,,0.0027143214875,,,S12!15,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9981,eQTL_GTEx_Brain_Cortex_v10,ENSG00000238083,1.603735e-06
+eQTL-SMR,Cortex,ARL17A,color,,0.011180070523333332,,,S12!50,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,1330,eQTL_GTEx_Brain_Cortex_v10,ENSG00000185829,9.908482e-06
+eQTL-SMR,"Frontal cortex, BA9",FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,"Frontal cortex, BA9",PLEKHM1,gray,,0.078309545825,,0.167426,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,46108,eQTL_GTEx_Brain_Frontal_Cortex_BA9_v10,ENSG00000225190,9.477706e-05
+eQTL-SMR,"Frontal cortex, BA9",CRHR1,gray,,0.10963731583333335,,0.3768102,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,29766,eQTL_GTEx_Brain_Frontal_Cortex_BA9_v10,ENSG00000120088,0.000199039
+eQTL-SMR,"Frontal cortex, BA9",SPPL2C,gray,,0.10963731583333335,,0.5145924,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,52973,eQTL_GTEx_Brain_Frontal_Cortex_BA9_v10,ENSG00000185294,0.000184084
+eQTL-SMR,"Frontal cortex, BA9",MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,"Frontal cortex, BA9",LRRC37A,color,,0.00401842391,,,S12!27,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39629,eQTL_GTEx_Brain_Frontal_Cortex_BA9_v10,ENSG00000176681,2.405152e-06
+eQTL-SMR,"Frontal cortex, BA9",LRRC37A2,color,,0.00401842391,,,S12!28,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39637,eQTL_GTEx_Brain_Frontal_Cortex_BA9_v10,ENSG00000238083,2.431724e-06
+eQTL-SMR,"Frontal cortex, BA9",ARL17A,color,,0.007629736818333334,,0.9184866,S12!48,SMR panel q · S12,0,1,SMR_all.csv.gz,24420,eQTL_GTEx_Brain_Frontal_Cortex_BA9_v10,ENSG00000185829,6.925631e-06
+eQTL-SMR,"Anterior cingulate, BA24",FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,"Anterior cingulate, BA24",PLEKHM1,color,,0.0108910649125,,,S12!55,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,46112,eQTL_GTEx_Brain_Anterior_cingulate_cortex_BA24_v10,ENSG00000225190,1.818967e-05
+eQTL-SMR,"Anterior cingulate, BA24",CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,"Anterior cingulate, BA24",SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,"Anterior cingulate, BA24",MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,"Anterior cingulate, BA24",LRRC37A,color,,0.0029534038299999996,,,S12!24,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39635,eQTL_GTEx_Brain_Anterior_cingulate_cortex_BA24_v10,ENSG00000176681,2.1292e-06
+eQTL-SMR,"Anterior cingulate, BA24",LRRC37A2,color,,0.0029534038299999996,,,S12!29,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39643,eQTL_GTEx_Brain_Anterior_cingulate_cortex_BA24_v10,ENSG00000238083,2.466308e-06
+eQTL-SMR,"Anterior cingulate, BA24",ARL17A,color,,0.004118711038333334,,,S12!44,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,24426,eQTL_GTEx_Brain_Anterior_cingulate_cortex_BA24_v10,ENSG00000185829,5.159137e-06
+eQTL-SMR,Caudate,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Caudate,PLEKHM1,color,,0.04076000096,,0.3875111,S12!57,SMR panel q · S12,0,1,SMR_all.csv.gz,13821,eQTL_GTEx_Brain_Caudate_basal_ganglia_v10,ENSG00000225190,4.829384e-05
+eQTL-SMR,Caudate,CRHR1,gray,,0.08819820256000001,,0.06576545,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,4426,eQTL_GTEx_Brain_Caudate_basal_ganglia_v10,ENSG00000120088,0.0001306253
+eQTL-SMR,Caudate,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Caudate,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Caudate,LRRC37A,color,,0.005896714032,,,S12!23,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9975,eQTL_GTEx_Brain_Caudate_basal_ganglia_v10,ENSG00000176681,1.995518e-06
+eQTL-SMR,Caudate,LRRC37A2,color,,0.005896714032,,,S12!40,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9982,eQTL_GTEx_Brain_Caudate_basal_ganglia_v10,ENSG00000238083,3.493314e-06
+eQTL-SMR,Caudate,ARL17A,color,,0.007157277546666666,,,S12!47,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,1331,eQTL_GTEx_Brain_Caudate_basal_ganglia_v10,ENSG00000185829,6.36014e-06
+eQTL-SMR,Putamen,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Putamen,PLEKHM1,gray,,0.063196443075,,0.6563464,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,13823,eQTL_GTEx_Brain_Putamen_basal_ganglia_v10,ENSG00000225190,8.857245e-05
+eQTL-SMR,Putamen,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Putamen,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Putamen,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Putamen,LRRC37A,color,,0.003232204945,,,S12!26,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9979,eQTL_GTEx_Brain_Putamen_basal_ganglia_v10,ENSG00000176681,2.265035e-06
+eQTL-SMR,Putamen,LRRC37A2,color,,0.003232204945,,,S12!13,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9986,eQTL_GTEx_Brain_Putamen_basal_ganglia_v10,ENSG00000238083,1.529619e-06
+eQTL-SMR,Putamen,ARL17A,color,,0.008598776644000002,,,S12!49,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,1334,eQTL_GTEx_Brain_Putamen_basal_ganglia_v10,ENSG00000185829,9.038658e-06
+eQTL-SMR,Nucleus accumbens,FMNL1,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Nucleus accumbens,PLEKHM1,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Nucleus accumbens,CRHR1,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Nucleus accumbens,SPPL2C,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Nucleus accumbens,MAPT,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Nucleus accumbens,LRRC37A,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Nucleus accumbens,LRRC37A2,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Nucleus accumbens,ARL17A,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Amygdala,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Amygdala,PLEKHM1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Amygdala,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Amygdala,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Amygdala,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Amygdala,LRRC37A,color,,0.002975344093,,,S12!36,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39632,eQTL_GTEx_Brain_Amygdala_v10,ENSG00000176681,3.069813e-06
+eQTL-SMR,Amygdala,LRRC37A2,color,,0.002975344093,,,S12!41,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39640,eQTL_GTEx_Brain_Amygdala_v10,ENSG00000238083,3.961843e-06
+eQTL-SMR,Amygdala,ARL17A,color,,0.0054826104133333334,,,S12!52,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,24423,eQTL_GTEx_Brain_Amygdala_v10,ENSG00000185829,1.095062e-05
+eQTL-SMR,Hippocampus,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Hippocampus,PLEKHM1,gray,,0.0860587786,,0.06385634,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,46113,eQTL_GTEx_Brain_Hippocampus_v10,ENSG00000225190,0.0001466078
+eQTL-SMR,Hippocampus,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Hippocampus,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Hippocampus,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Hippocampus,LRRC37A,color,,0.0029452971539999998,,,S12!30,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39636,eQTL_GTEx_Brain_Hippocampus_v10,ENSG00000176681,2.508771e-06
+eQTL-SMR,Hippocampus,LRRC37A2,color,,0.0029452971539999998,,,S12!21,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39644,eQTL_GTEx_Brain_Hippocampus_v10,ENSG00000238083,1.885188e-06
+eQTL-SMR,Hippocampus,ARL17A,color,,0.013951009853333333,,,S12!54,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,24427,eQTL_GTEx_Brain_Hippocampus_v10,ENSG00000185829,1.782497e-05
+eQTL-SMR,Hypothalamus,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Hypothalamus,PLEKHM1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Hypothalamus,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Hypothalamus,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Hypothalamus,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Hypothalamus,LRRC37A,color,,0.002098977906,,,S12!8,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39633,eQTL_GTEx_Brain_Hypothalamus_v10,ENSG00000176681,1.260047e-06
+eQTL-SMR,Hypothalamus,LRRC37A2,color,,0.002098977906,,,S12!19,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39641,eQTL_GTEx_Brain_Hypothalamus_v10,ENSG00000238083,1.762366e-06
+eQTL-SMR,Hypothalamus,ARL17A,color,,0.002437978588,,,S12!37,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,24424,eQTL_GTEx_Brain_Hypothalamus_v10,ENSG00000185829,3.070502e-06
+eQTL-SMR,Substantia nigra,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Substantia nigra,PLEKHM1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Substantia nigra,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Substantia nigra,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Substantia nigra,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Substantia nigra,LRRC37A,color,,0.0032638247415,,,S12!33,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9976,eQTL_GTEx_Brain_Substantia_nigra_v10,ENSG00000176681,2.855194e-06
+eQTL-SMR,Substantia nigra,LRRC37A2,color,,0.0032638247415,,,S12!42,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9983,eQTL_GTEx_Brain_Substantia_nigra_v10,ENSG00000238083,4.302999e-06
+eQTL-SMR,Substantia nigra,ARL17A,gray,,0.08197514033333334,,,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,1332,eQTL_GTEx_Brain_Substantia_nigra_v10,ENSG00000185829,0.000162113
+eQTL-SMR,Cerebellum,FMNL1,color,,0.0033942361700000003,,,S12!43,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,6789,eQTL_GTEx_Brain_Cerebellum_v10,ENSG00000184922,4.566237e-06
+eQTL-SMR,Cerebellum,PLEKHM1,color,,0.0026390935,,,S12!25,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,13819,eQTL_GTEx_Brain_Cerebellum_v10,ENSG00000225190,2.218905e-06
+eQTL-SMR,Cerebellum,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cerebellum,SPPL2C,color,,0.0026390935,,,S12!34,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,17835,eQTL_GTEx_Brain_Cerebellum_v10,ENSG00000185294,2.958625e-06
+eQTL-SMR,Cerebellum,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cerebellum,LRRC37A,color,,0.0026390935,,,S12!14,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9973,eQTL_GTEx_Brain_Cerebellum_v10,ENSG00000176681,1.536642e-06
+eQTL-SMR,Cerebellum,LRRC37A2,color,,0.0026390935,,,S12!20,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9980,eQTL_GTEx_Brain_Cerebellum_v10,ENSG00000238083,1.823986e-06
+eQTL-SMR,Cerebellum,ARL17A,color,,0.0026390935,,,S12!32,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,1329,eQTL_GTEx_Brain_Cerebellum_v10,ENSG00000185829,2.676659e-06
+eQTL-SMR,Cerebellar hemisphere,FMNL1,color,,0.0078106001766666665,,,S12!51,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,6790,eQTL_GTEx_Brain_Cerebellar_Hemisphere_v10,ENSG00000184922,1.068238e-05
+eQTL-SMR,Cerebellar hemisphere,PLEKHM1,color,,0.002819893408,,,S12!31,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,13822,eQTL_GTEx_Brain_Cerebellar_Hemisphere_v10,ENSG00000225190,2.571136e-06
+eQTL-SMR,Cerebellar hemisphere,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cerebellar hemisphere,SPPL2C,color,,0.0030110981708,,,S12!39,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,17836,eQTL_GTEx_Brain_Cerebellar_Hemisphere_v10,ENSG00000185294,3.431842e-06
+eQTL-SMR,Cerebellar hemisphere,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cerebellar hemisphere,LRRC37A,color,,0.0028108795853333335,,,S12!11,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9977,eQTL_GTEx_Brain_Cerebellar_Hemisphere_v10,ENSG00000176681,1.469858e-06
+eQTL-SMR,Cerebellar hemisphere,LRRC37A2,color,,0.0028108795853333335,,,S12!16,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9984,eQTL_GTEx_Brain_Cerebellar_Hemisphere_v10,ENSG00000238083,1.606065e-06
+eQTL-SMR,Cerebellar hemisphere,ARL17A,color,,0.0028108795853333335,,,S12!22,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,1333,eQTL_GTEx_Brain_Cerebellar_Hemisphere_v10,ENSG00000185829,1.922188e-06
+eQTL-SMR,Cervical spinal cord,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cervical spinal cord,PLEKHM1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cervical spinal cord,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cervical spinal cord,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cervical spinal cord,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Cervical spinal cord,LRRC37A,color,,0.00667111412,,,S12!45,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9978,eQTL_GTEx_Brain_Spinal_cord_cervical_c-1_v10,ENSG00000176681,5.94044e-06
+eQTL-SMR,Cervical spinal cord,LRRC37A2,color,,0.00667111412,,,S12!35,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,9985,eQTL_GTEx_Brain_Spinal_cord_cervical_c-1_v10,ENSG00000238083,3.000562e-06
+eQTL-SMR,Cervical spinal cord,ARL17A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Whole blood,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Whole blood,PLEKHM1,gray,,0.1856516904,,,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,46109,eQTL_GTEx_Whole_Blood_v10,ENSG00000225190,0.0001290748
+eQTL-SMR,Whole blood,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Whole blood,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Whole blood,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+eQTL-SMR,Whole blood,LRRC37A,color,,0.004810717008,,,S12!7,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39630,eQTL_GTEx_Whole_Blood_v10,ENSG00000176681,1.162021e-06
+eQTL-SMR,Whole blood,LRRC37A2,color,,0.004810717008,,,S12!18,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,39638,eQTL_GTEx_Whole_Blood_v10,ENSG00000238083,1.758303e-06
+eQTL-SMR,Whole blood,ARL17A,gray,,0.5216500594285713,,0.3815045,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,24421,eQTL_GTEx_Whole_Blood_v10,ENSG00000185829,0.0007972251
+sQTL-SMR,Cortex,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cortex,PLEKHM1,gray,,0.1494007164,,,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,68577,sQTL_GTEx_Brain_Cortex_v10,ENSG00000225190,0.0003024306
+sQTL-SMR,Cortex,CRHR1,color,,0.005597626632000001,,,S12!84,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,63179,sQTL_GTEx_Brain_Cortex_v10,ENSG00000120088,5.665614e-06
+sQTL-SMR,Cortex,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cortex,MAPT,color,,0.03215632402666666,,,S12!96,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,66464,sQTL_GTEx_Brain_Cortex_v10,ENSG00000186868,4.882033e-05
+sQTL-SMR,Cortex,LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cortex,LRRC37A2,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cortex,ARL17A,gray,,0.7194053215189873,,0.02991226,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,61263,sQTL_GTEx_Brain_Cortex_v10,ENSG00000185829,0.09845418
+sQTL-SMR,"Frontal cortex, BA9",FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,"Frontal cortex, BA9",PLEKHM1,gray,,0.133406203125,,,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,85137,sQTL_GTEx_Brain_Frontal_Cortex_BA9_v10,ENSG00000225190,0.0002845999
+sQTL-SMR,"Frontal cortex, BA9",CRHR1,color,,0.0030924796875,,,S12!78,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,77245,sQTL_GTEx_Brain_Frontal_Cortex_BA9_v10,ENSG00000120088,3.298645e-06
+sQTL-SMR,"Frontal cortex, BA9",SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,"Frontal cortex, BA9",MAPT,color,,0.00813296875,,,S12!89,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,82197,sQTL_GTEx_Brain_Frontal_Cortex_BA9_v10,ENSG00000186868,1.301275e-05
+sQTL-SMR,"Frontal cortex, BA9",LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,"Frontal cortex, BA9",LRRC37A2,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,"Frontal cortex, BA9",ARL17A,gray,,0.8247215154867257,,0.001013096,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,74495,sQTL_GTEx_Brain_Frontal_Cortex_BA9_v10,ENSG00000185829,0.296868
+sQTL-SMR,"Anterior cingulate, BA24",FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,"Anterior cingulate, BA24",PLEKHM1,color,,0.046805389680000004,,,S12!101,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,85134,sQTL_GTEx_Brain_Anterior_cingulate_cortex_BA24_v10,ENSG00000225190,9.270695e-05
+sQTL-SMR,"Anterior cingulate, BA24",CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,"Anterior cingulate, BA24",SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,"Anterior cingulate, BA24",MAPT,color,,0.046805389680000004,,0.3305184,S12!102,SMR panel q · S12,0,1,SMR_all.csv.gz,82195,sQTL_GTEx_Brain_Anterior_cingulate_cortex_BA24_v10,ENSG00000186868,9.462006e-05
+sQTL-SMR,"Anterior cingulate, BA24",LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,"Anterior cingulate, BA24",LRRC37A2,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,"Anterior cingulate, BA24",ARL17A,gray,,0.8286736527131782,,0.01667273,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,74491,sQTL_GTEx_Brain_Anterior_cingulate_cortex_BA24_v10,ENSG00000185829,0.215299
+sQTL-SMR,Caudate,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Caudate,PLEKHM1,gray,,0.10461492128,,0.5533407,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,68578,sQTL_GTEx_Brain_Caudate_basal_ganglia_v10,ENSG00000225190,0.0002576775
+sQTL-SMR,Caudate,CRHR1,color,,0.009644557560000001,,,S12!88,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,63181,sQTL_GTEx_Brain_Caudate_basal_ganglia_v10,ENSG00000120088,1.003596e-05
+sQTL-SMR,Caudate,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Caudate,MAPT,color,,0.03245482793333333,,0.3711774,S12!97,SMR panel q · S12,0,1,SMR_all.csv.gz,66465,sQTL_GTEx_Brain_Caudate_basal_ganglia_v10,ENSG00000186868,5.06579e-05
+sQTL-SMR,Caudate,LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Caudate,LRRC37A2,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Caudate,ARL17A,gray,,0.8098249778210117,,0.001644392,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,61264,sQTL_GTEx_Brain_Caudate_basal_ganglia_v10,ENSG00000185829,0.2159446
+sQTL-SMR,Putamen,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Putamen,PLEKHM1,gray,,0.140509532,,0.1430235,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,68581,sQTL_GTEx_Brain_Putamen_basal_ganglia_v10,ENSG00000225190,0.0002758695
+sQTL-SMR,Putamen,CRHR1,color,,0.0155943096,,,S12!92,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,63184,sQTL_GTEx_Brain_Putamen_basal_ganglia_v10,ENSG00000120088,2.04114e-05
+sQTL-SMR,Putamen,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Putamen,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Putamen,LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Putamen,LRRC37A2,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Putamen,ARL17A,gray,,0.8733555040183697,,0.003700517,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,61268,sQTL_GTEx_Brain_Putamen_basal_ganglia_v10,ENSG00000185829,0.4695374
+sQTL-SMR,Nucleus accumbens,FMNL1,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Nucleus accumbens,PLEKHM1,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Nucleus accumbens,CRHR1,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Nucleus accumbens,SPPL2C,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Nucleus accumbens,MAPT,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Nucleus accumbens,LRRC37A,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Nucleus accumbens,LRRC37A2,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Nucleus accumbens,ARL17A,dash,,,,,,SMR unavailable · S12 表注确认伏隔核无相应记录,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Amygdala,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Amygdala,PLEKHM1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Amygdala,CRHR1,color,,0.016058215,,,S12!94,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,77246,sQTL_GTEx_Brain_Amygdala_v10,ENSG00000120088,3.1181e-05
+sQTL-SMR,Amygdala,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Amygdala,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Amygdala,LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Amygdala,LRRC37A2,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Amygdala,ARL17A,gray,,0.873226476070529,,0.004501053,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,74496,sQTL_GTEx_Brain_Amygdala_v10,ENSG00000185829,0.3001868
+sQTL-SMR,Hippocampus,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Hippocampus,PLEKHM1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Hippocampus,CRHR1,color,,0.00969873489,,,S12!90,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,77243,sQTL_GTEx_Brain_Hippocampus_v10,ENSG00000120088,1.344246e-05
+sQTL-SMR,Hippocampus,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Hippocampus,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Hippocampus,LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Hippocampus,LRRC37A2,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Hippocampus,ARL17A,gray,,0.856658541022444,,0.007543466,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,74493,sQTL_GTEx_Brain_Hippocampus_v10,ENSG00000185829,0.4693156
+sQTL-SMR,Hypothalamus,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Hypothalamus,PLEKHM1,gray,,0.07385735555,,0.7624176,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,85135,sQTL_GTEx_Brain_Hypothalamus_v10,ENSG00000225190,0.0001367347
+sQTL-SMR,Hypothalamus,CRHR1,color,,0.0057548395905,,,S12!86,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,77242,sQTL_GTEx_Brain_Hypothalamus_v10,ENSG00000120088,7.022379e-06
+sQTL-SMR,Hypothalamus,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Hypothalamus,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Hypothalamus,LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Hypothalamus,LRRC37A2,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Hypothalamus,ARL17A,gray,,0.7954219072164949,,0.1875945,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,74492,sQTL_GTEx_Brain_Hypothalamus_v10,ENSG00000185829,0.09799807
+sQTL-SMR,Substantia nigra,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Substantia nigra,PLEKHM1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Substantia nigra,CRHR1,color,,0.009230737945,,,S12!91,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,63180,sQTL_GTEx_Brain_Substantia_nigra_v10,ENSG00000120088,1.661699e-05
+sQTL-SMR,Substantia nigra,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Substantia nigra,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Substantia nigra,LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Substantia nigra,LRRC37A2,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Substantia nigra,ARL17A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cerebellum,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cerebellum,PLEKHM1,color,,0.0021532950320000003,,,S12!71,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,68580,sQTL_GTEx_Brain_Cerebellum_v10,ENSG00000225190,1.782529e-06
+sQTL-SMR,Cerebellum,CRHR1,color,,0.0036498844199999996,,,S12!85,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,63183,sQTL_GTEx_Brain_Cerebellum_v10,ENSG00000120088,6.042855e-06
+sQTL-SMR,Cerebellum,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cerebellum,MAPT,color,,0.0036498844199999996,,,S12!83,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,66468,sQTL_GTEx_Brain_Cerebellum_v10,ENSG00000186868,4.938534e-06
+sQTL-SMR,Cerebellum,LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cerebellum,LRRC37A2,gray,,0.7140224258760108,,0.1279571,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,66256,sQTL_GTEx_Brain_Cerebellum_v10,ENSG00000238083,0.1028365
+sQTL-SMR,Cerebellum,ARL17A,gray,,0.7950876950914341,,0.0008323929,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,61267,sQTL_GTEx_Brain_Cerebellum_v10,ENSG00000185829,0.3413623
+sQTL-SMR,Cerebellar hemisphere,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cerebellar hemisphere,PLEKHM1,color,,0.002951693406,,,S12!66,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,68579,sQTL_GTEx_Brain_Cerebellar_Hemisphere_v10,ENSG00000225190,1.154358e-06
+sQTL-SMR,Cerebellar hemisphere,CRHR1,gray,,0.058328545239999995,,0.6059223,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,63182,sQTL_GTEx_Brain_Cerebellar_Hemisphere_v10,ENSG00000120088,0.0001140566
+sQTL-SMR,Cerebellar hemisphere,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cerebellar hemisphere,MAPT,color,,0.0038654092290000006,,,S12!82,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,66467,sQTL_GTEx_Brain_Cerebellar_Hemisphere_v10,ENSG00000186868,4.535091e-06
+sQTL-SMR,Cerebellar hemisphere,LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cerebellar hemisphere,LRRC37A2,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cerebellar hemisphere,ARL17A,gray,,0.7663065354519774,,0.02404302,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,61266,sQTL_GTEx_Brain_Cerebellar_Hemisphere_v10,ENSG00000185829,0.2118325
+sQTL-SMR,Cervical spinal cord,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cervical spinal cord,PLEKHM1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cervical spinal cord,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cervical spinal cord,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cervical spinal cord,MAPT,gray,,0.0741112011,,,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,66466,sQTL_GTEx_Brain_Spinal_cord_cervical_c-1_v10,ENSG00000186868,0.0001072521
+sQTL-SMR,Cervical spinal cord,LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cervical spinal cord,LRRC37A2,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Cervical spinal cord,ARL17A,gray,,0.7745913507109005,,0.04516367,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,61265,sQTL_GTEx_Brain_Spinal_cord_cervical_c-1_v10,ENSG00000185829,0.1034607
+sQTL-SMR,Whole blood,FMNL1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Whole blood,PLEKHM1,color,,0.028117746239999998,,,S12!93,SMR panel q · S12，HEIDI P 未提供,0,0,SMR_all.csv.gz,85138,sQTL_GTEx_Whole_Blood_v10,ENSG00000225190,2.492708e-05
+sQTL-SMR,Whole blood,CRHR1,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Whole blood,SPPL2C,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Whole blood,MAPT,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Whole blood,LRRC37A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,
+sQTL-SMR,Whole blood,LRRC37A2,gray,,0.6647569579746836,,0.00158697,,参考面板内 q ≥ 0.05，灰方块不加白芯。,0,0,SMR_all.csv.gz,81854,sQTL_GTEx_Whole_Blood_v10,ENSG00000238083,0.1139591
+sQTL-SMR,Whole blood,ARL17A,dash,,,,,,全量文件未列该基因与组织组合，绘制短横。,0,0,SMR_all.csv.gz,,,,

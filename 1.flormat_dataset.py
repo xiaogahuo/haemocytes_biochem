@@ -85,6 +85,14 @@ def format2Dataset(suffix):
     id_cols = [str(code)+suffix for code in id_cols]
     df_haemocytes.rename(columns=dict(zip(id_cols, names_cols)), inplace=True)
     print("Haemocytes_cols: {}".format(names_cols))
+    # ---- 空值统计（必须在 z 变换和 fillna(0) 之前）----
+    hae_stats = pd.DataFrame({
+        'Column': names_cols,
+        'NonNull_Count': [df_haemocytes[col].notna().sum() for col in names_cols],
+        'Total_Count': [len(df_haemocytes)] * len(names_cols),
+        'Null_Ratio': [df_haemocytes[col].isna().mean() for col in names_cols]
+    })
+
     for col in names_cols:
         df_haemocytes[col] = (df_haemocytes[col] - df_haemocytes[col].mean()) / df_haemocytes[col].std(ddof=0)  # z变换
         df_haemocytes[col] = df_haemocytes[col].fillna(0)  # fill NA with 0
@@ -96,11 +104,25 @@ def format2Dataset(suffix):
     id_cols = [str(code) + suffix for code in id_cols]
     df_biochem.rename(columns=dict(zip(id_cols, names_cols)), inplace=True)
     print("Biochem_cols: {}".format(names_cols))
+    # ---- 空值统计（同上）----
+    bio_stats = pd.DataFrame({
+        'Column': names_cols,
+        'NonNull_Count': [df_biochem[col].notna().sum() for col in names_cols],
+        'Total_Count': [len(df_biochem)] * len(names_cols),
+        'Null_Ratio': [df_biochem[col].isna().mean() for col in names_cols],
+    })
+
     for col in names_cols:
         df_biochem[col] = (df_biochem[col] - df_biochem[col].mean()) / df_biochem[col].std(ddof=0)  # z变换
         df_biochem[col] = df_biochem[col].fillna(0)  # fill NA with 0
     df_biochem.to_csv(data_path+"Biochem{}.csv".format(suffix), index=None)
     print("haemocytes: {}, biochem: {}".format(df_haemocytes.shape[0],df_biochem.shape[0]))
+
+    # ========== 写出空值统计到 xlsx（两个 sheet）==========
+    stats_file = data_path + 'Hae_Bio_Null_statistics.xlsx'
+    with pd.ExcelWriter(stats_file, engine='openpyxl') as writer:
+        hae_stats.to_excel(writer, sheet_name='Haemocytes', index=False)
+        bio_stats.to_excel(writer, sheet_name='Biochem', index=False)
 
 
 def format_MDD(suffix):
@@ -155,7 +177,7 @@ if __name__ == '__main__':
     # format2Dataset("-1.0") # "FollowUP"
     # format2Dataset("-2.0") # "FollowUP2"
 
-    format_MDD("-0.0")
+    # format_MDD("-0.0")
     # format_MDD("-1.0")
     # format_MDD("-2.0")
 
@@ -164,3 +186,6 @@ if __name__ == '__main__':
     # null_counts = df[['chronic_num']].isnull().sum()
     # # 打印每列的空值数量
     # print(null_counts)
+
+    # df = pd.read_csv(root_path + "1.social_demography.csv", low_memory=False, usecols=['eid'])
+    # print(df.shape)

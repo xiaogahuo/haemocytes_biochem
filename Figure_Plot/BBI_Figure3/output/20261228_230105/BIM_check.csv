@@ -1,0 +1,3 @@
+group,lead,expected,observed,passed
+SMD,rs199504,17:44861003,"(17, 44861003)",True
+ESD,rs6936540,6:117785047,"(6, 117785047)",True

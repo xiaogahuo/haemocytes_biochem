@@ -1,0 +1,37 @@
+﻿exp_Name,model_name,task,sample,PRS,test_cases,test_controls,AUC,AUC_CI_low,AUC_CI_high
+ALL_cluster12_vs_0,covr10,All cases vs. HC,Full sample,No,3942,80110,0.746,0.738,0.754
+ALL_cluster12_vs_0,covr10_PRS,All cases vs. HC,Full sample,Yes,3942,80110,0.751,0.743,0.759
+ALL_cluster1_vs_0,covr10,SMD vs. HC,Full sample,No,1931,80110,0.816,0.806,0.825
+ALL_cluster1_vs_0,covr10_PRS,SMD vs. HC,Full sample,Yes,1931,80110,0.823,0.813,0.832
+ALL_cluster2_vs_0,covr10,ESD vs. HC,Full sample,No,2011,80110,0.759,0.748,0.768
+ALL_cluster2_vs_0,covr10_PRS,ESD vs. HC,Full sample,Yes,2011,80110,0.756,0.745,0.766
+ALL_cluster12_vs_0,Hae_Bio,All cases vs. HC,Full sample,No,3942,80110,0.655,0.646,0.663
+ALL_cluster12_vs_0,Hae_Bio_PRS,All cases vs. HC,Full sample,Yes,3942,80110,0.680,0.671,0.687
+ALL_cluster1_vs_0,Hae_Bio,SMD vs. HC,Full sample,No,1931,80110,0.831,0.824,0.838
+ALL_cluster1_vs_0,Hae_Bio_PRS,SMD vs. HC,Full sample,Yes,1931,80110,0.836,0.829,0.843
+ALL_cluster2_vs_0,Hae_Bio,ESD vs. HC,Full sample,No,2011,80110,0.763,0.754,0.771
+ALL_cluster2_vs_0,Hae_Bio_PRS,ESD vs. HC,Full sample,Yes,2011,80110,0.768,0.759,0.776
+ALL_cluster12_vs_0,Top19,All cases vs. HC,Full sample,No,3942,80110,0.658,0.648,0.666
+ALL_cluster12_vs_0,Top19_PRS,All cases vs. HC,Full sample,Yes,3942,80110,0.661,0.652,0.669
+ALL_cluster1_vs_0,Top19,SMD vs. HC,Full sample,No,1931,80110,0.833,0.826,0.840
+ALL_cluster1_vs_0,Top19_PRS,SMD vs. HC,Full sample,Yes,1931,80110,0.839,0.832,0.846
+ALL_cluster2_vs_0,Top19,ESD vs. HC,Full sample,No,2011,80110,0.767,0.759,0.776
+ALL_cluster2_vs_0,Top19_PRS,ESD vs. HC,Full sample,Yes,2011,80110,0.772,0.764,0.780
+ALL_cluster12_vs_0,Top19_covr3,All cases vs. HC,Full sample,No,3942,80110,0.697,0.688,0.705
+ALL_cluster12_vs_0,Top19_covr3_PRS,All cases vs. HC,Full sample,Yes,3942,80110,0.706,0.697,0.714
+ALL_cluster1_vs_0,Top19_covr3,SMD vs. HC,Full sample,No,1931,80110,0.853,0.847,0.860
+ALL_cluster1_vs_0,Top19_covr3_PRS,SMD vs. HC,Full sample,Yes,1931,80110,0.853,0.846,0.859
+ALL_cluster2_vs_0,Top19_covr3,ESD vs. HC,Full sample,No,2011,80110,0.784,0.776,0.791
+ALL_cluster2_vs_0,Top19_covr3_PRS,ESD vs. HC,Full sample,Yes,2011,80110,0.788,0.780,0.795
+ALL_cluster12_vs_0,Hae_Bio_covr10,All cases vs. HC,Full sample,No,3942,80110,0.758,0.749,0.765
+ALL_cluster12_vs_0,Hae_Bio_covr10_PRS,All cases vs. HC,Full sample,Yes,3942,80110,0.762,0.754,0.770
+ALL_cluster1_vs_0,Hae_Bio_covr10,SMD vs. HC,Full sample,No,1931,80110,0.877,0.871,0.884
+ALL_cluster1_vs_0,Hae_Bio_covr10_PRS,SMD vs. HC,Full sample,Yes,1931,80110,0.878,0.872,0.884
+ALL_cluster2_vs_0,Hae_Bio_covr10,ESD vs. HC,Full sample,No,2011,80110,0.820,0.811,0.827
+ALL_cluster2_vs_0,Hae_Bio_covr10_PRS,ESD vs. HC,Full sample,Yes,2011,80110,0.820,0.812,0.828
+ALL_cluster12_vs_0,Top19_covr10,All cases vs. HC,Full sample,No,3942,80110,0.757,0.750,0.765
+ALL_cluster12_vs_0,Top19_covr10_PRS,All cases vs. HC,Full sample,Yes,3942,80110,0.762,0.754,0.769
+ALL_cluster1_vs_0,Top19_covr10,SMD vs. HC,Full sample,No,1931,80110,0.876,0.869,0.882
+ALL_cluster1_vs_0,Top19_covr10_PRS,SMD vs. HC,Full sample,Yes,1931,80110,0.878,0.871,0.884
+ALL_cluster2_vs_0,Top19_covr10,ESD vs. HC,Full sample,No,2011,80110,0.820,0.811,0.827
+ALL_cluster2_vs_0,Top19_covr10_PRS,ESD vs. HC,Full sample,Yes,2011,80110,0.822,0.813,0.829

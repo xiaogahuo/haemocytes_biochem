@@ -6,7 +6,7 @@ from statsmodels.stats.multitest import multipletests
 
 
 def Sample_QC(l1, l2, f_name):
-    df_Y = load_final_cluster(2)
+    df_Y = load_final_cluster('Hae_Bio_0.0', 2)
     df_NC = pd.read_csv(data_path + "Diag_NC-0.0.csv", low_memory=False, usecols=['eid'])
     df_NC['final_cluster'] = 0
     df_C = pd.concat([df_NC, df_Y])
@@ -89,6 +89,8 @@ def split_cluster(l1, l2, f_name):
 
 def plot_manhattan_QQ(file_name, cut=20, sig_level=5e-8):
     df = pd.read_csv(bed_path + "{}/{}/{}_gwas_summary.txt.gz".format(exp_name, file_name, file_name), sep=r'\s+', engine='python')
+    out_path = bed_path + "{}/{}/{}_gwas_summary_head20k.txt.gz".format(exp_name, file_name, file_name)
+    df.head(20000).to_csv(out_path, sep='\t', index=False, compression='gzip')
     print(df.columns.tolist()) # 'SNP','CHR','BP','A1','A2','P','OR','BETA','SE'
     print("file_name: {}, snp number: {}".format(file_name, df.shape[0]))
     df_m = gl.Sumstats(df, snpid="SNP", chrom="CHR", pos="BP", ea="A1", nea="A2", eaf=None,
@@ -162,7 +164,7 @@ if __name__ == '__main__':
     # split_cluster([1], [2], '1_VS_2')
 
     # # after GWAS  - 2.3
-    cnt_sig_pvalue()
+    # cnt_sig_pvalue()
     # plot_manhattan_QQ('0_VS_12', cut=9)
     # plot_manhattan_QQ('0_VS_1', cut=9)
     # plot_manhattan_QQ('0_VS_2', cut=9)

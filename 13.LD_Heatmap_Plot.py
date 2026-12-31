@@ -3,10 +3,9 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 from SUtils import *
 
-file_path = '/mnt/agents/upload/ld.xls'
 
 # 读取数据
-df_raw = pd.read_excel(multiview_result_path+"ld.xlsx", sheet_name='Figure', header=None)
+df_raw = pd.read_excel(multiview_result_path+"Supplementary Table S4. Cross-Trait.xlsx", sheet_name=0, header=None)
 
 # 提取 trait 名称、rg 和 p-value
 traits = df_raw.iloc[2:, 0].values
@@ -45,5 +44,5 @@ sns.heatmap(
 ax.set_xticklabels(ax.get_xticklabels(), rotation=30, ha='right', fontsize=11)
 ax.set_yticklabels(ax.get_yticklabels(), rotation=0, fontsize=11)
 plt.tight_layout()
-plt.savefig(multiview_result_path+"ld.png", dpi=720, bbox_inches='tight')
+plt.savefig(multiview_result_path+"Supplementary Table S4. Cross-Trait.png", dpi=720, bbox_inches='tight')
 plt.show()

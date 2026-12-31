@@ -26,8 +26,8 @@ final_path = path + f"final_cluster_{cohort_stage}/"
 result_path = final_path
 multiview_result_path = path + "multiview_cluster_0/"
 
-def load_final_cluster(subtype_num):
-    csv_path = multiview_result_path+f"Hae_Bio_0.0_Subtype_{subtype_num}_anchor_2_beta_0.2500_lambda_0.0010_results.csv"
+def load_final_cluster(cluster_labels, subtype_num):
+    csv_path = multiview_result_path+f"{cluster_labels}_Subtype_{subtype_num}_anchor_2_beta_0.2500_lambda_0.0010_results.csv"
     df = pd.read_csv(csv_path, low_memory=False, usecols=['eid', 'final_cluster'])
     print(f"成功加载文件: {csv_path}")
     return df
@@ -39,7 +39,7 @@ def load_final_cluster(subtype_num):
 Haemocytes = ['WBC', 'RBC', 'HGB', 'HCT', 'MCV', 'MCH', 'MCHC', 'RDW', 'PLT', 'PCT', 'MPV', 'PDW', 'LYcnt', 'MOcnt', 'NEcnt', 'EOcnt', 'BAnt', 'NRBCcnt', 'Lyp', 'Mop', 'Nep', 'Eop', 'Bap', 'NRBCp', 'RETp', 'RETcnt', 'MRV', 'MSCV', 'IRF', 'HLRp','HLRc']   #31
 Biochem = ['ALB', 'ALP', 'ALT', 'APOA.bio', 'APOB.bio', 'AST', 'DBIL', 'UREA', 'CALC', 'CHOL', 'CREA', 'CRP', 'CYSC', 'GGT', 'GLU', 'HbA1c', 'HDL', 'IGF1', 'LDL', 'LPa', 'OEST', 'PHOS', 'RF', 'SHBG.bio', 'TBIL', 'TEST', 'TP', 'TRIG', 'UA', 'VITD']   #30
 Hae_Bio = Haemocytes + Biochem
-Top17 =['APOA.bio', 'CRP', 'CYSC', 'GGT', 'HDL', 'HLRc', 'NEcnt', 'RBC', 'RETcnt', 'SHBG.bio', 'TBIL', 'TEST', 'TRIG', 'UA', 'UREA', 'VITD', 'WBC']
+Top19 = ['CRP', 'CYSC', 'GGT', 'GLU', 'HDL', 'HGB', 'HLRc', 'NEcnt', 'OEST', 'RBC', 'RETcnt', 'SHBG.bio', 'TBIL', 'TEST',  'TRIG', 'UA', 'UREA', 'VITD', 'WBC']
 
 cat_cols = ['Sex_cate', 'Townsend_index_cate', 'Qualifications_cate', 'Smoking_status_cate', 'Alcohol_status_cate', 'BMI_cate', 'IPAQ_cate', 'family_history']
 conti_cols = ['Age', 'chronic_num']
@@ -84,7 +84,7 @@ def annot_trans(pval):
 def social_stats(exps, cmp_col):  # 'MDD'
     for exp in exps:
         df = pd.read_csv(data_path + exp + '.csv')
-        print('---------------exp: {}, number: {}------------------------'.format(exp, df.shape[0]))
+        print('---------------exp: {}, Number: {}------------------------'.format(exp, df.shape[0]))
         for col in cat_cols+[cmp_col]:
             count_1feature(col, df)
         for col in Haemocytes + Biochem + conti_cols:
@@ -295,5 +295,4 @@ if __name__ == '__main__':
     # df = pd.merge(df1, df2, left_on='coding', right_on='Assay Target', how='inner')
     # df.to_csv(path + "protein2923.csv", index=None)
     # print(df.shape[0])
-    load_final_cluster()
     pass

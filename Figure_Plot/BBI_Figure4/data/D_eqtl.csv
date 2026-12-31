@@ -1,0 +1,11 @@
+﻿rsID,gene,tissue,label,NES,P,source_row
+rs6936540,DCBLD1,Whole Blood,Whole blood,-0.44,7.8e-40,S7!460
+rs6936540,DCBLD1,Artery - Aorta,Aorta,-0.2,9.4e-05,S7!475
+rs6936540,DCBLD1,Stomach,Stomach,0.17,3.4e-07,S7!466
+rs6936540,DCBLD1,Adipose - Subcutaneous,Subcutaneous fat,0.18,1.3e-06,S7!467
+rs6936540,DCBLD1,Heart - Left Ventricle,Left ventricle,0.2,8.5e-06,S7!470
+rs6936540,DCBLD1,Testis,Testis,0.23,3.6e-05,S7!473
+rs6936540,DCBLD1,Small Intestine - Terminal Ileum,Terminal ileum,0.25,8.9e-06,S7!471
+rs6936540,DCBLD1,Adipose - Visceral (Omentum),Visceral fat,0.27,1.3e-09,S7!464
+rs6936540,DCBLD1,Lung,Lung,0.27,1.7e-14,S7!462
+rs6936540,DCBLD1,Thyroid,Thyroid,0.44,5e-20,S7!461

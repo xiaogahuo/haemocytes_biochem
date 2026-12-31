@@ -22,7 +22,7 @@ def PHQ_plot(df):
 if __name__ == '__main__':
     df_MDD, df_NC = pd.read_csv(data_path + "Diag_MDD-0.0.csv", low_memory=False), pd.read_csv(data_path + "Diag_NC-0.0.csv", low_memory=False)
     df_NC['final_cluster'] = 0
-    df_Y = load_final_cluster(2)
+    df_Y = load_final_cluster('Hae_Bio_0.0', 2)
     df_MDD = pd.merge(df_MDD, df_Y, how='inner', on='eid', sort=True, suffixes=('_x', '_y'), copy=True, indicator=False)
     df = pd.concat([df_MDD, df_NC])
     print(df.columns.tolist())

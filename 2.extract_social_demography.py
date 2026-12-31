@@ -173,9 +173,10 @@ def get_preprocess_data(suffix):
 
     df_haemocytes = pd.read_csv(data_path + "Haemocytes{}.csv".format(suffix), usecols=['eid']+Haemocytes)
     df_biochem = pd.read_csv(data_path + "Biochem{}.csv".format(suffix), usecols=['eid']+Biochem)
+    df = reduce(lambda left, right: pd.merge(left, right, on=['eid'], how='inner'), [df, df_haemocytes, df_biochem])
+    df_Cate100048 = pd.read_csv(data_path+"Cate_100048_format.csv") # pain_cate
+    df = pd.merge(df, df_Cate100048, on=['eid'], how='left')
 
-    df = reduce(lambda left, right: pd.merge(left, right, on=['eid'], how='inner'),
-                    [df, df_haemocytes, df_biochem])
     df_PRS = pd.read_csv(PRS_path + "5e02_PRS.sscore", sep=r'[ \t]', engine='python', usecols=['#FID', 'SCORE1_AVG'])
     df_PRS.rename(columns={'#FID': 'eid', 'SCORE1_AVG': 'PRS_Score_5e-02'}, inplace=True)
     df = reduce(lambda left, right: pd.merge(left, right, on=['eid'], how='left'), [df, df_PRS])
@@ -188,22 +189,24 @@ def get_preprocess_data(suffix):
     df_MDD.to_csv(data_path + f"Diag_MDD{suffix}.csv", index=None)
     df_NC.to_csv(data_path + f"Diag_NC{suffix}.csv", index=None)
 
-    # df_after_diag = df[df['Btime'] == 2]
-    # df_after_diag.to_csv(data_path + "{}_MDD_after_{}.csv".format("Diag", suffix), index=None)
-
 
 if __name__ == '__main__':
     get_preprocess_data("-0.0")  # "Baseline"
-    # get_preprocess_data("-1.0")  # "FollowUP"
 
-    # # # 4. 社会人口学数据统计
+    # # 4. 社会人口学数据统计
     # exps = ['Diag-0.0']
     # social_stats(exps, 'MDD')
 
-    # df_NC = pd.read_csv(data_path + "Diag_NC-0.0.csv", low_memory=False)
-    # print(df_NC.shape[0])
-    # df = df_NC[df_NC['PHQ'] == 1]
-    # print(df.shape[0])
+    cols = ['3799-0.0', '3773-0.0', '4067-0.0', '3414-0.0', '3571-0.0', '3404-0.0', '3741-0.0', '2956-0.0', 'pain_type_num']
+    df = pd.read_csv(data_path+'Diag_MDD-0.0.csv', usecols=cols)
+    for col in cols: # pain
+        vc = df[col].value_counts(dropna=False)
+        print(f"\n=== {col} (dtype={df[col].dtype}, nunique={df[col].nunique(dropna=True)}) ===")
+        print(vc)
+
+    print(df.head(20).to_string())
+
+
 
 
 

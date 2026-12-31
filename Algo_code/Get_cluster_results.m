@@ -3,18 +3,30 @@ clc;
 warning off;
 addpath(genpath('./'));
 
-%% ==================== 参数设置 ====================
-subtype_k_range   = [2,3,4,5,6,7];              % 亚型数量范围
-anchor_multiplier = [1,2,3,5];                  % 锚点数 = subtype_k * multiplier
-beta_range        = [2^(-2), 2^1, 2^4, 2^7];    % β 参数范围
-lambda_grid       = [0.001, 0.1, 1, 10, 100];   % λ 参数范围
+%%% ==================== 参数设置 ====================
+% subtype_k_range   = [2,3,4,5,6,7];              % 亚型数量范围
+% anchor_multiplier = [1,2,3,5];                  % 锚点数 = subtype_k * multiplier
+% beta_range        = [2^(-2), 2^1, 2^4, 2^7];    % β 参数范围
+% lambda_grid       = [0.001, 0.1, 1, 10, 100];   % λ 参数范围
 
-root_path = "/data4/myuan/"
+subtype_k_range   = [2];              % 亚型数量范围
+anchor_multiplier = [1];   % 锚点数 = subtype_k * multiplier（1 → 锚点=2）
+beta_range        = [2^(-2)];    % β 参数范围
+lambda_grid       = [0.001];   % λ 参数范围
+
+root_path = "/data/UKBioBank/FileHandler_And_Dataset/"
 path = root_path +"Hae_Bio/"
 data_path = path + "dataset/"
 multiview_result_path= path + "multiview_cluster_0/"
 
+% ds = {'Hae_Bio_0.0_mean_imputation', 'Hae_Bio_0.0_median_imputation',  'Hae_Bio_0.0_mean_imputation_LESS_BIO',  'Hae_Bio_0.0_median_imputation_LESS_BIO'}
+
+% ds = {'Hae_Bio_0.0', 'Hae_Bio_male_0.0', 'Hae_Bio_female_0.0', ...
+%      'Hae_Bio_NC_0.0', 'Hae_Bio_NC_male_0.0', 'Hae_Bio_NC_female_0.0'};
+
+% ds = {'Hae_Bio_0.0_OLS_res'};
 ds = {'Hae_Bio_0.0'};
+
 %% ==================== 主循环 ====================
 for dsi = 1:length(ds)
     dataName = ds{dsi};

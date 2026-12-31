@@ -40,7 +40,7 @@ if __name__ == '__main__':
     df_NC = pd.read_csv(data_path + "Diag_NC-0.0.csv", low_memory=False, usecols=['eid'])  #
     df_NC['final_cluster'] = 0  #
     #df_Y = pd.read_csv("/data4/myuan/Hae_Bio/F6_results.csv", low_memory=False, usecols=['eid', 'final_cluster'])   #
-    df_Y = load_final_cluster(2)
+    df_Y = load_final_cluster('Hae_Bio_0.0', 2)
     df = pd.concat([df_Y, df_NC])
     df = [df]
     for f in ['5e08', '1e07', '5e07', '1e06', '5e06', '1e05', '5e05', '1e04', '5e04', '1e03', '5e03', '1e02', '5e02']:

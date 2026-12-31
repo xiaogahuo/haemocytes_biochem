@@ -53,7 +53,7 @@ def run_grid_search(exp_Name, model_name, cols, n_estimators, class_weights):
     best_params_df.to_csv(os.path.join(final_result_path, "{}_best_params.csv".format(model_name)), index=False)
 
 if __name__ == '__main__':
-    all_cols = Haemocytes_cols + Biochem_cols
+    all_cols = Hae_Bio
     # 更新 `cols_l` 为包含所有特征的列表
     cols_l = [all_cols]
     # 现在 `filtered_feature_lists` 中的特征列表都已过滤掉缺失列
